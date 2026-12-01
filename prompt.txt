@@ -1,0 +1,4 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: "Make the best gardening game" — https://make.fun/bounty/best-gardening-game-20261201-2200
+Entry: Taman Senja, a rooftop dusk garden game. Built with the installed skills (brainstorming for the idea, implement, ui-taste, code-review), matched to the bounty criteria: beds with crops at several growth stages, a watering can in hand, a seed and harvest inventory, and the season's calendar on screen.
