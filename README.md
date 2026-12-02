@@ -1,8 +1,8 @@
 # Taman Senja
 
-[![Taman Senja — make.fun bounty](https://img.shields.io/badge/make.fun-bounty-f2c14e)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![Taman Senja — gardening game](https://img.shields.io/badge/game-gardening-6fae4e)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![Taman Senja — Node 22, no dependencies](https://img.shields.io/badge/node-22%2B-3d6b4f)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/skwanz001/taman-senja/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/skwanz001/taman-senja/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 **Taman Senja** is a gardening game for the make.fun bounty
 [*Make the best gardening game*](https://make.fun/bounty/best-gardening-game-20261201-2200):
